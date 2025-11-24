@@ -15,7 +15,7 @@ const AboutDetails = () => {
             Architect of Enchantment
           </h2>
           <p className="font-light  text-xs sm:text-sm md:text-base   ">
-            My journey as a Full Stack Alchemist is an exploration of the web's deepest mysteries. I command an arsenal of tools, with the power of JavaScript flowing through every line of code. From crafting enchanting Front-End user experiences (React/Next.js) to architecting robust Back-End solutions and optimizing the sacred art of the Jamstack, I ensure speed, security, and dynamic performance. I don't just build websites; I cast sophisticated digital spells, transforming complex requirements into captivating, seamless realities. Let's conjure the next generation of web experience together.
+            My journey as a Full Stack Alchemist is an exploration of the web&apos;s deepest mysteries. I command an arsenal of tools, with the power of JavaScript flowing through every line of code. From crafting enchanting Front-End user experiences (React/Next.js) to architecting robust Back-End solutions and optimizing the sacred art of the Jamstack, I ensure speed, security, and dynamic performance. I don&apos;t just build websites; I cast sophisticated digital spells, transforming complex requirements into captivating, seamless realities. Let&apos;s conjure the next generation of web experience together.
           </p>
         </ItemLayout>
 
